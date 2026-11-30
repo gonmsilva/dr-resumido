@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-30",
+  "overview": "Dia calmo. O destaque é um acórdão do Tribunal Constitucional que trava a aplicação de uma regra do IVA a serviços que nada têm a ver com a construção de edifícios. O Governo exonerou ainda o presidente da ULS da Região de Aveiro; o resto da Série I são portarias de extensão de contratos coletivos.",
+  "highlights": [
+    {
+      "id": "1201465103",
+      "headline": "Tribunal Constitucional limita regra do IVA aos serviços de construção de edifícios",
+      "explanation": "O Tribunal julgou inconstitucional a alínea j) do n.º 1 do artigo 2.º do Código do IVA quando é interpretada de forma a abranger aquisições de serviços que não estão relacionadas com a construção de edifícios. Interessa a empresas que compram serviços na fronteira da construção civil e que foram tributadas com base nessa leitura.",
+      "tags": ["impostos", "justica", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1201131442",
+      "headline": "Governo exonera presidente da ULS da Região de Aveiro",
+      "explanation": "O Conselho de Ministros afastou o presidente do conselho de administração da Unidade Local de Saúde da Região de Aveiro, invocando mera conveniência. O sumário não indica quem o substitui.",
+      "tags": ["saude", "estado"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    {
+      "id": "1201465104",
+      "note": "O Tribunal Constitucional aceita que uma empresa seja condenada numa contraordenação sem se identificar a pessoa que praticou o ato, e que o tribunal aplique uma coima efetiva a quem recorreu de uma coima suspensa.",
+      "tags": ["justica", "empresas"]
+    },
+    {
+      "id": "1201131456",
+      "note": "O parlamento da Madeira recomenda ao Governo da República que estude uma ligação por ferry articulada com as ligações entre Espanha continental e as Canárias.",
+      "tags": ["infraestruturas"]
+    },
+    {
+      "id": "1201131447",
+      "note": "Catorze portarias de extensão alargam contratos coletivos a setores inteiros, entre eles a metalurgia e metalomecânica (esta), a química, o vestuário, o comércio do Porto, Braga e Aveiro e os prestadores de cuidados de saúde.",
+      "tags": ["trabalho"]
+    },
+    {
+      "id": "1201327964",
+      "note": "Autorizado um sistema de videovigilância em Lagos.",
+      "tags": ["estado"]
+    },
+    {
+      "id": "1201327967",
+      "note": "As atividades da Universidade Lusófona (COFAC) passam a contar para o regime fiscal do mecenato educacional, o que dá benefícios fiscais a quem lhe faça donativos.",
+      "tags": ["educacao", "impostos"]
+    },
+    {
+      "id": "1201327938",
+      "note": "Alterado o despacho que autoriza a despesa plurianual com a ampliação da imagiologia do Hospital das Forças Armadas, em Lisboa.",
+      "tags": ["saude", "impostos"]
+    }
+  ]
+}
