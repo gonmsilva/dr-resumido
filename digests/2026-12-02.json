@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-02",
+  "overview": "Dia calmo. A Série I traz sobretudo portarias de extensão de contratos coletivos; o que sobressai é a despesa plurianual da Força Aérea com os helicópteros UH-60 e a expropriação urgente dos terrenos para o IC 35 entre Rans e Entre-os-Rios.",
+  "highlights": [
+    {
+      "id": "1201465470",
+      "headline": "IC 35 Rans/Entre-os-Rios: expropriações declaradas urgentes",
+      "explanation": "O Governo declara a utilidade pública, com caráter de urgência, das expropriações dos imóveis necessários à obra do IC 35 entre Rans e Entre-os-Rios. Afeta os proprietários dos terrenos abrangidos e permite avançar com a obra.",
+      "tags": ["infraestruturas", "habitacao"],
+      "importance": "medium"
+    },
+    {
+      "id": "1201533099",
+      "headline": "Força Aérea autorizada a gastar na manutenção dos helicópteros UH-60",
+      "explanation": "O Conselho de Ministros autoriza a Força Aérea a assumir o encargo plurianual e a realizar a despesa com a sustentação logística dos UH-60 em 2026 e 2027.",
+      "tags": ["impostos", "empresas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    {
+      "id": "1201630255",
+      "note": "Lisboa abre um período de discussão pública; o sumário não diz sobre o quê.",
+      "tags": ["estado"]
+    },
+    {
+      "id": "1201630251",
+      "note": "Figueira da Foz altera o PDM através de um procedimento simplificado de reclassificação de solos.",
+      "tags": ["habitacao"]
+    },
+    {
+      "id": "1201630229",
+      "note": "A APDL publica o Regulamento de Exploração do Porto de Viana do Castelo.",
+      "tags": ["infraestruturas", "empresas"]
+    },
+    {
+      "id": "1201630177",
+      "note": "A Defesa aloca à Marinha verba de uma resolução do Conselho de Ministros de junho, com dois despachos semelhantes no mesmo dia.",
+      "tags": ["impostos", "estado"]
+    },
+    {
+      "id": "1201465474",
+      "note": "O Estado cede à Câmara da Horta, por 50 anos, o imóvel militar «Posição de Espalamaca», no Faial.",
+      "tags": ["estado", "habitacao"]
+    },
+    {
+      "id": "1201630261",
+      "note": "Loures publica o regulamento da Reserva Natural Local do Paul das Caniceiras.",
+      "tags": ["energia"]
+    },
+    {
+      "id": "1201630273",
+      "note": "Alverca do Ribatejo e Sobralinho põe em consulta pública a revisão da tabela de taxas e preços; a freguesia de Amora faz o mesmo.",
+      "tags": ["impostos", "estado"]
+    }
+  ]
+}
