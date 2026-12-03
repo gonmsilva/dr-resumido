@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-03",
+  "overview": "Dia calmo. O destaque vai para um acórdão do Supremo Tribunal Administrativo que clarifica a responsabilidade de quem devia ter retido IRS e não o fez, e para a aprovação por Portugal das novas regras europeias sobre a eleição do Parlamento Europeu. O resto é sobretudo urbanismo local e organização interna da Segurança Social.",
+  "highlights": [
+    {
+      "id": "1201630561",
+      "headline": "Quem não retém IRS responde logo pela dívida, diz o Supremo Administrativo",
+      "explanation": "O Supremo Tribunal Administrativo fixou que a entidade obrigada a reter IRS na fonte (por exemplo, o empregador) é responsável de forma solidária e originária pelo imposto que não reteve. O Fisco pode exigir-lhe o pagamento sem ter de interpelar primeiro o titular do rendimento.",
+      "tags": ["impostos", "justica", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1201630559",
+      "headline": "Portugal aprova alteração às regras de eleição do Parlamento Europeu",
+      "explanation": "A Assembleia da República aprovou a decisão do Conselho da UE, de maio de 2026, que altera o Ato relativo à eleição dos eurodeputados por sufrágio universal direto. O Presidente da República ratificou-a no mesmo dia.",
+      "tags": ["estado"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1201987102", "note": "A CP foi autorizada pelo seu conselho de administração a assumir compromissos plurianuais; o sumário não diz para quê nem quanto.", "tags": ["infraestruturas"] },
+    { "id": "1201987165", "note": "Odivelas abre discussão pública sobre a operação de reabilitação urbana da Vertente Sul e o respetivo programa estratégico.", "tags": ["habitacao"] },
+    { "id": "1201987394", "note": "Sintra desclassifica a área urbana de génese ilegal (AUGI) 18, no Bairro das Fontaínhas.", "tags": ["habitacao"] },
+    { "id": "1201987139", "note": "Gondomar inicia a alteração do PDM na zona da central de valorização de biorresíduos da LIPOR.", "tags": ["habitacao", "energia"] },
+    { "id": "1201986687", "note": "Nova delimitação da Reserva Ecológica Nacional no concelho de Guimarães.", "tags": ["energia", "habitacao"] },
+    { "id": "1201630560", "note": "Mudam as regras do exame e da emissão da carta de caçador.", "tags": ["empresas"] },
+    { "id": "1201987101", "note": "Decisão nacional favorável ao registo da «Banana da Madeira» como indicação geográfica protegida.", "tags": ["empresas"] },
+    { "id": "1201986727", "note": "Governo cria grupo de trabalho para reforçar a proteção da maternidade na prática desportiva.", "tags": ["social", "trabalho"] }
+  ]
+}

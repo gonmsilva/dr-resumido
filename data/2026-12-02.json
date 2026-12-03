@@ -2178,7 +2178,40 @@
       "summary": "Serviço de Utilização Comum dos Hospitais Aquisição de seguro de Danos Patrimoniais e Perdas de Exploração",
       "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/28505-2026-1201630539",
       "candidate": false
+    },
+    {
+      "id": "1201533155",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "28506/2026",
+      "issue": "233/2026",
+      "date": "2026-12-02",
+      "summary": "Município do Porto Direito de utilização e manutenção de todo o licenciamento Autodesk",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/28506-2026-1201533155",
+      "candidate": false
+    },
+    {
+      "id": "1201533160",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "28507/2026",
+      "issue": "233/2026",
+      "date": "2026-12-02",
+      "summary": "Unidade Local de Saúde de São José, EPE Filtros, Kits, Sistemas e outros dispositivos médicos, para a ULS S. José, EPE",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/28507-2026-1201533160",
+      "candidate": false
+    },
+    {
+      "id": "1201630547",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "28508/2026",
+      "issue": "233/2026",
+      "date": "2026-12-02",
+      "summary": "Unidade Local de Saúde de São José, EPE Cateteres, Implantes, Próteses e outros dispositivos médicos, para a ULS S. José, EPE",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/28508-2026-1201630547",
+      "candidate": false
     }
   ],
-  "fetched_at": "2026-12-02T10:10:39+00:00"
+  "fetched_at": "2026-12-02T14:10:39+00:00"
 }
