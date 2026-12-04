@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-04",
+  "overview": "Dia marcado pelo urbanismo no Porto, com a abertura da discussão pública da 2.ª alteração ao Plano Diretor Municipal, e por decisões do Conselho de Ministros na Defesa e na candidatura portuguesa a uma gigafábrica europeia de inteligência artificial. Há ainda um passo no contrato do Hospital de Lisboa Oriental e a repartição pelas regiões autónomas de uma ajuda europeia de emergência aos agricultores.",
+  "highlights": [
+    {
+      "id": "1202478393",
+      "headline": "Porto abre discussão pública da 2.ª alteração ao PDM",
+      "explanation": "Começa o período em que moradores, proprietários e promotores podem pronunciar-se sobre a segunda alteração ao Plano Diretor Municipal do Porto, o documento que define o que se pode construir e onde na cidade.",
+      "tags": ["habitacao", "estado"],
+      "importance": "high"
+    },
+    {
+      "id": "1202477676",
+      "headline": "Hospital de Lisboa Oriental: aditamento ao contrato de gestão vai ser assinado",
+      "explanation": "O Governo delega na Administração Central do Sistema de Saúde a assinatura do acordo de aditamento ao contrato da parceria que abrange a conceção, construção, financiamento e exploração do novo Hospital de Lisboa Oriental.",
+      "tags": ["saude", "infraestruturas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1202480781",
+      "headline": "Governo declara estratégica a candidatura a uma gigafábrica de IA",
+      "explanation": "O Conselho de Ministros reconhece a importância estratégica da candidatura portuguesa ao concurso europeu da EuroHPC para a construção de gigafábricas de inteligência artificial.",
+      "tags": ["empresas", "educacao"],
+      "importance": "medium"
+    },
+    {
+      "id": "1202480780",
+      "headline": "Exército autorizado a comprar viaturas táticas 6×6",
+      "explanation": "O Conselho de Ministros autoriza a despesa com a aquisição de viaturas táticas médias 6×6 para o Exército. No mesmo dia foi também autorizada a compra de um sistema integrado de guerra eletrónica.",
+      "tags": ["impostos", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1202478431",
+      "headline": "Ajuda europeia de emergência aos agricultores repartida pelos Açores e pela Madeira",
+      "explanation": "Finanças e Agricultura definem como é dividida pelas duas regiões autónomas a ajuda financeira de emergência da União Europeia destinada a compensar os agricultores afetados pela crise no Médio Oriente.",
+      "tags": ["empresas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1202478392", "note": "O Porto inicia também a alteração do regulamento que reparte a edificabilidade e os encargos urbanísticos entre proprietários.", "tags": ["habitacao", "impostos"] },
+    { "id": "1202480782", "note": "O Exército fica autorizado a realizar, ainda em 2026, a despesa com um Sistema Integrado de Guerra Eletrónica.", "tags": ["impostos", "empresas"] },
+    { "id": "1202477683", "note": "O Chefe do Estado-Maior da Força Aérea recebe poderes para conduzir a compra de três aeronaves de transporte aéreo estratégico e especial.", "tags": ["impostos", "estado"] },
+    { "id": "1202480783", "note": "Alterada a resolução que manda fazer os estudos sobre a localização do novo campo de tiro da Força Aérea.", "tags": ["estado", "infraestruturas"] },
+    { "id": "1202081671", "note": "A AIMA é autorizada a assumir encargos plurianuais com a contratação de serviços jurídicos para a representar em tribunal.", "tags": ["estado", "justica"] },
+    { "id": "1202477677", "note": "O Fundo Ambiental reparte por vários anos os encargos do Programa Alcateia 2025-2035, de conservação do lobo-ibérico.", "tags": ["energia"] },
+    { "id": "1202081672", "note": "Fixada a parcela adicional da comissão de gestão da AICEP pela participação portuguesa na Expo 2020 Dubai, com 3,5 milhões de euros reconhecidos como rendimento.", "tags": ["empresas", "impostos"] }
+  ]
+}
