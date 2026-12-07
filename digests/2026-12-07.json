@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-07",
+  "overview": "O Tribunal Constitucional declarou inconstitucional, com força obrigatória geral, uma norma das regras de cobrança eletrónica de portagens. O Governo transpôs para a lei portuguesa o regulamento europeu dos combustíveis sustentáveis na aviação e fixou as compensações aos criadores de ovinos atingidos pela língua azul. No Porto, arranca a terceira alteração ao Plano Diretor Municipal.",
+  "highlights": [
+    {
+      "id": "1202480846",
+      "headline": "Tribunal Constitucional chumba norma da cobrança eletrónica de portagens",
+      "explanation": "O tribunal declarou inconstitucional, com força obrigatória geral, uma norma da portaria que define como se usa o dispositivo eletrónico de matrícula na cobrança de portagens. A norma deixa de poder ser aplicada a qualquer condutor.",
+      "tags": ["justica", "infraestruturas"],
+      "importance": "high"
+    },
+    {
+      "id": "1202480842",
+      "headline": "Combustíveis sustentáveis na aviação: regulamento europeu passa a ter execução em Portugal",
+      "explanation": "O decreto-lei assegura a aplicação em Portugal do regulamento europeu que cria condições de concorrência equitativas para um transporte aéreo sustentável. Diz respeito a companhias aéreas, aeroportos e fornecedores de combustível.",
+      "tags": ["energia", "infraestruturas", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1202800844",
+      "headline": "Porto inicia a terceira alteração ao Plano Diretor Municipal",
+      "explanation": "A câmara abriu o procedimento para alterar de novo o PDM, o plano que define o que se pode construir e onde na cidade. Interessa a proprietários, promotores e moradores.",
+      "tags": ["habitacao"],
+      "importance": "medium"
+    },
+    {
+      "id": "1202480845",
+      "headline": "Língua azul: definidas as regras de compensação aos criadores de ovinos",
+      "explanation": "A portaria estabelece como é apoiada a quebra de rendimento dos produtores pecuários que perderam ovinos no surto de língua azul, entre 1 de junho de 2025 e 16 de janeiro de 2026.",
+      "tags": ["empresas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1202480844", "note": "O Governo autoriza a despesa com contratos-programa com instituições de ensino superior para financiar cursos de profissionalização em serviço.", "tags": ["educacao", "impostos"] },
+    { "id": "1202480841", "note": "O Parlamento recomenda ao Governo que reduza os sobrecustos da insularidade no custo de vida dos Açores e da Madeira.", "tags": ["social", "estado"] },
+    { "id": "1202480839", "note": "O Parlamento recomenda ao Governo o reforço da saúde e dos direitos das mulheres na menopausa.", "tags": ["saude"] },
+    { "id": "1202749157", "note": "A Renova obtém o reconhecimento de interesse público para usar cerca de 26 hectares de Reserva Agrícola Nacional em Torres Novas numa unidade de produção de energia para autoconsumo.", "tags": ["energia", "empresas"] },
+    { "id": "1202800819", "note": "A Amadora põe em discussão pública a prorrogação das normas provisórias para parte da Quinta do Estado, na Falagueira-Venda Nova.", "tags": ["habitacao"] },
+    { "id": "1202800855", "note": "Terras de Bouro altera o regulamento da sua taxa municipal turística.", "tags": ["impostos", "empresas"] },
+    { "id": "1202480843", "note": "Alterado o diploma que dá autonomia administrativa e financeira ao Conselho Superior dos Tribunais Administrativos e Fiscais e organiza os seus serviços.", "tags": ["justica", "estado"] },
+    { "id": "1202749168", "note": "O Banco de Portugal põe em circulação a moeda de coleção «Portugal. 40 Anos União Europeia».", "tags": ["banca"] }
+  ]
+}
