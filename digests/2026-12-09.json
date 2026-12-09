@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-09",
+  "overview": "Dia calmo, com apenas dois diplomas na Série I. O que importa é o decreto-lei que torna o leilão eletrónico a regra nas vendas judiciais, com efeito direto em quem compra ou perde imóveis em execuções. Na Série II, o Governo reprograma a despesa da modernização da Linha do Douro; o resto é sobretudo expediente municipal.",
+  "highlights": [
+    {
+      "id": "1202922852",
+      "headline": "Leilão eletrónico passa a ser obrigatório nas vendas judiciais",
+      "explanation": "O decreto-lei estabelece que os bens vendidos em processos judiciais têm de ir a leilão eletrónico e define os casos em que ainda se admitem outras formas de venda. Afeta credores, devedores e quem compra casas e outros bens penhorados.",
+      "tags": ["justica", "habitacao", "banca"],
+      "importance": "high"
+    },
+    {
+      "id": "1203143182",
+      "headline": "Linha do Douro: despesa da obra Caíde–Marco–Régua é reprogramada",
+      "explanation": "A Infraestruturas de Portugal fica autorizada a redistribuir pelos próximos anos os encargos com empreitadas e aquisições necessárias para concluir a 2.ª fase da modernização do troço Caíde–Marco–Régua.",
+      "tags": ["infraestruturas", "impostos"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1202801142", "note": "Expropriação urgente de terrenos para estabilizar taludes na Linha do Minho, perto do km 53.", "tags": ["infraestruturas"] },
+    { "id": "1203143181", "note": "A Infraestruturas de Portugal pode repartir por vários anos os encargos do contrato de atualização de inventário e inspeções de rotina.", "tags": ["infraestruturas", "impostos"] },
+    { "id": "1202922853", "note": "Nova reprogramação da despesa da obra do MIA Portugal, o centro de investigação do envelhecimento da Universidade de Coimbra.", "tags": ["educacao", "impostos"] },
+    { "id": "1203143194", "note": "A Força Aérea recebe poderes para executar a despesa plurianual com a sustentação logística dos helicópteros UH-60.", "tags": ["estado", "impostos"] },
+    { "id": "1203143525", "note": "Lagoa (Algarve) aprova o tarifário do serviço de gestão de resíduos urbanos.", "tags": ["impostos", "energia"] },
+    { "id": "1203143535", "note": "Nelas põe em consulta um regulamento de isenção de derrama para 2027.", "tags": ["impostos", "empresas"] },
+    { "id": "1203143519", "note": "Cantanhede inicia a 4.ª alteração à revisão do seu Plano Diretor Municipal.", "tags": ["habitacao"] },
+    { "id": "1203143571", "note": "A Freguesia de Arroios, em Lisboa, publica o regulamento de licenciamento de atividades ruidosas temporárias.", "tags": ["estado"] }
+  ]
+}
