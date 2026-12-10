@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-10",
+  "overview": "Dia de vários decretos-leis: o Governo abre a porta a fundos europeus para o sistema de apoio à reposição da capacidade produtiva das empresas e mexe nas regras do Portugal 2030 e do PRR, cria um regime para os terminais rodoviários de passageiros e aplica as regras europeias sobre combustíveis limpos no transporte marítimo. A função pública fica com tolerância de ponto a 24 e 31 de dezembro, e o Parlamento publica um conjunto de recomendações, da prevenção sísmica à segurança dos funiculares.",
+  "highlights": [
+    {
+      "id": "1203683810",
+      "headline": "Fundos europeus vão cofinanciar o apoio à reposição da capacidade produtiva das empresas",
+      "explanation": "O decreto-lei prevê o cofinanciamento europeu do Sistema de Apoio à Reposição das Capacidades Produtivas e da Competitividade. Altera ainda as condições de financiamento do Portugal 2030 e o regime de compensação de dívidas resultantes de apoios do PRR, o que interessa a todas as empresas com projetos apoiados.",
+      "tags": ["empresas", "impostos"],
+      "importance": "high"
+    },
+    {
+      "id": "1203684903",
+      "headline": "Tolerância de ponto na função pública a 24 e 31 de dezembro",
+      "explanation": "Os trabalhadores dos serviços da administração direta do Estado, centrais e desconcentrados, e dos institutos públicos têm tolerância de ponto na véspera de Natal e na véspera de Ano Novo. Conte com serviços públicos fechados ou a meio gás nesses dois dias.",
+      "tags": ["trabalho", "estado"],
+      "importance": "high"
+    },
+    {
+      "id": "1203684886",
+      "headline": "Terminais rodoviários de passageiros passam a ter regime jurídico próprio",
+      "explanation": "O decreto-lei estabelece as regras aplicáveis aos terminais rodoviários de transporte público de passageiros, com impacto para operadores de autocarros, gestores de terminais e municípios.",
+      "tags": ["infraestruturas", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1203684884",
+      "headline": "Combustíveis renováveis no transporte marítimo: Portugal aplica o regulamento europeu",
+      "explanation": "O decreto-lei assegura a execução em Portugal do Regulamento (UE) 2023/1805, sobre a utilização de combustíveis renováveis e hipocarbónicos nos navios. Afeta armadores, portos e fornecedores de combustível.",
+      "tags": ["energia", "infraestruturas", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1203143864",
+      "headline": "IP3 Coimbra–Viseu: encargos da duplicação entre Lagoa Azul e Santa Comba Dão repartidos por vários anos",
+      "explanation": "A Infraestruturas de Portugal fica autorizada a repartir por vários anos a despesa do contrato de duplicação e requalificação deste troço do IP3, um passo necessário para a obra avançar.",
+      "tags": ["infraestruturas", "impostos"],
+      "importance": "medium"
+    },
+    {
+      "id": "1203684887",
+      "headline": "Novo regime jurídico do ensino português no estrangeiro",
+      "explanation": "O decreto-lei aprova o regime que enquadra o ensino português fora do país, relevante para as comunidades emigrantes e para os professores colocados no estrangeiro.",
+      "tags": ["educacao"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1203684879", "note": "Parlamento recomenda ao Governo mais fiscalização e prevenção sísmica na construção e na reabilitação urbana.", "tags": ["habitacao"] },
+    { "id": "1203684880", "note": "Parlamento recomenda padrões técnicos e de segurança mais exigentes e supervisão independente para funiculares e elétricos.", "tags": ["infraestruturas"] },
+    { "id": "1203684881", "note": "Parlamento recomenda prorrogar os apoios ao emprego e à recuperação das empresas afetadas pela tempestade Kristin.", "tags": ["empresas", "trabalho"] },
+    { "id": "1203684882", "note": "Parlamento recomenda que ambos os pais possam acompanhar em simultâneo filhos com doença oncológica.", "tags": ["social", "saude"] },
+    { "id": "1203684885", "note": "Alterado o regime das contraordenações da aviação civil, ao abrigo de autorização do Parlamento.", "tags": ["justica", "infraestruturas"] },
+    { "id": "1203551052", "note": "Almada altera o PDM para redefinir o uso do solo em áreas de espaço-canal cuja reserva para infraestruturas caducou.", "tags": ["habitacao"] },
+    { "id": "1203551278", "note": "Maia põe em discussão pública a proposta de Carta Municipal de Habitação.", "tags": ["habitacao"] },
+    { "id": "1203551066", "note": "Coimbra altera as taxas municipais de acesso e estacionamento de veículos.", "tags": ["impostos"] }
+  ]
+}
