@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-11",
+  "overview": "Dia marcado pela habitação: o Estado reforça a garantia pública ao crédito à habitação dos jovens até aos 35 anos e Lisboa delimita a sua Zona de Pressão Urbanística para 2027-2031. Na 1.ª série, o Governo conclui a designação das zonas de conservação da Serra da Estrela e de Alvito/Cuba, e o Parlamento aprova várias recomendações sobre segurança nos transportes públicos. Há ainda luz verde para a promoção de 1451 polícias da PSP.",
+  "highlights": [
+    {
+      "id": "1203683869",
+      "headline": "Reforço da garantia do Estado no crédito à habitação para jovens",
+      "explanation": "O Secretário de Estado do Tesouro e das Finanças autoriza o pedido de reforço da garantia pessoal do Estado dada aos bancos para viabilizar crédito à compra de habitação própria permanente por jovens até aos 35 anos. O sumário não indica o montante nem os bancos abrangidos.",
+      "tags": ["habitacao", "banca"],
+      "importance": "high"
+    },
+    {
+      "id": "1204135984",
+      "headline": "Lisboa delimita a Zona de Pressão Urbanística para 2027-2031",
+      "explanation": "O Município de Lisboa publica a delimitação da sua Zona de Pressão Urbanística para os próximos cinco anos. Esta figura identifica as áreas onde é mais difícil aceder à habitação e interessa sobretudo a proprietários de imóveis na cidade, em particular de casas devolutas.",
+      "tags": ["habitacao", "impostos"],
+      "importance": "high"
+    },
+    {
+      "id": "1203684953",
+      "headline": "Serra da Estrela passa a Zona Especial de Conservação",
+      "explanation": "Um decreto-lei conclui o processo de designação da Zona Especial de Conservação da Serra da Estrela, no âmbito da rede europeia de áreas protegidas. No mesmo dia é concluída a designação da zona de Alvito/Cuba, no Alentejo.",
+      "tags": ["energia"],
+      "importance": "medium"
+    },
+    {
+      "id": "1203683873",
+      "headline": "Autorizada a promoção de 1451 elementos da PSP",
+      "explanation": "As Finanças e a Administração Interna autorizam a promoção de 1451 elementos da Polícia de Segurança Pública.",
+      "tags": ["trabalho", "estado"],
+      "importance": "medium"
+    },
+    {
+      "id": "1204135704",
+      "headline": "Posto de corte de 400 kV na Figueira da Foz declarado de utilidade pública",
+      "explanation": "O Governo declara de imprescindível utilidade pública o projeto do Posto de Corte de Lares, a 400 kV, na freguesia de Maiorca, o que permite avançar com a instalação desta infraestrutura da rede elétrica.",
+      "tags": ["energia", "infraestruturas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1203684954", "note": "Concluída a designação da Zona Especial de Conservação Alvito/Cuba.", "tags": ["energia"] },
+    { "id": "1203684947", "note": "O Parlamento recomenda ao Governo bloqueadores de ignição sensíveis ao álcool nos veículos de transporte coletivo, sobretudo de crianças e jovens.", "tags": ["infraestruturas", "estado"] },
+    { "id": "1203684950", "note": "O Parlamento recomenda o reforço da segurança e proteção dos utilizadores dos transportes públicos.", "tags": ["infraestruturas", "estado"] },
+    { "id": "1203684948", "note": "O Parlamento recomenda um levantamento dos terminais rodoviários e um programa para os requalificar.", "tags": ["infraestruturas"] },
+    { "id": "1203683874", "note": "A ULS do Oeste é autorizada a assumir um encargo plurianual com a disponibilização de camas de agudos.", "tags": ["saude", "impostos"] },
+    { "id": "1204135706", "note": "Aberto o procedimento de classificação nacional do Palácio Porto Côvo, em Lisboa; o mesmo acontece com o Restaurante Estrela da Sé.", "tags": ["habitacao", "estado"] },
+    { "id": "1204135983", "note": "O Município de Leiria altera o seu Plano Diretor Municipal.", "tags": ["habitacao"] },
+    { "id": "1203683872", "note": "Autorizado o protocolo financeiro entre o IPDJ e a Câmara do Porto para a iniciativa «Porto, Capital Nacional de Juventude 2026».", "tags": ["estado", "impostos"] }
+  ]
+}
