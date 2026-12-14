@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-14",
+  "overview": "O Governo prolonga o prazo para celebrar créditos à primeira habitação com garantia pública do Estado. Nos tribunais, o Supremo Tribunal Administrativo fixa como se calcula a derrama estadual e o Constitucional aceita juros de mora fiscais sem teto máximo. Nas escolas, fica suspenso o calendário de adoção de novos manuais para 2027/2028.",
+  "highlights": [
+    {
+      "id": "1204392196",
+      "headline": "Garantia do Estado no crédito à primeira habitação prolongada",
+      "explanation": "O prazo para assinar contratos de crédito à habitação abrangidos pela garantia pessoal do Estado na compra da primeira casa própria e permanente é prorrogado. Quem ainda está a preparar a compra ganha mais tempo para recorrer ao apoio.",
+      "tags": ["habitacao", "banca"],
+      "importance": "high"
+    },
+    {
+      "id": "1204392197",
+      "headline": "STA uniformiza o cálculo da derrama estadual",
+      "explanation": "O Supremo Tribunal Administrativo decide que a derrama estadual incide sobre o lucro tributável acima de 1,5 milhões de euros das empresas residentes, incluindo a parte imputável a estabelecimentos estáveis nos Açores e na Madeira. Fixa a regra para os litígios pendentes sobre o tema.",
+      "tags": ["impostos", "empresas", "justica"],
+      "importance": "medium"
+    },
+    {
+      "id": "1204380992",
+      "headline": "Juros de mora sobre dívidas fiscais sem limite máximo são constitucionais",
+      "explanation": "O Tribunal Constitucional aceita que os juros de mora em dívidas ao Fisco corram até ao pagamento, sem teto, e que essa regra se aplique às execuções fiscais que já estavam pendentes quando a lei mudou.",
+      "tags": ["impostos", "justica"],
+      "importance": "medium"
+    },
+    {
+      "id": "1204078371",
+      "headline": "Suspensa a adoção de novos manuais escolares para 2027/2028",
+      "explanation": "O Ministério da Educação suspende o calendário de adoção de manuais escolares para o ano letivo de 2027/2028, bem como a avaliação e certificação prévias. Na prática, as escolas não escolhem novos manuais nesse ciclo.",
+      "tags": ["educacao"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1204392194", "note": "O Parlamento recomenda ao Governo que promova o teletrabalho para reduzir os gastos com combustíveis.", "tags": ["trabalho", "energia"] },
+    { "id": "1204392195", "note": "Alterados os requisitos de formação científica para contratação de professores com cursos pós-Bolonha pelas escolas.", "tags": ["educacao", "trabalho"] },
+    { "id": "1204380991", "note": "Constitucional valida coimas aos CTT por falhas na densidade da rede postal e na qualidade do serviço, sem identificar o funcionário responsável.", "tags": ["justica", "empresas"] },
+    { "id": "1204078363", "note": "ASAE altera o regulamento do registo de prestadores de serviços a sociedades e outras entidades coletivas.", "tags": ["empresas"] },
+    { "id": "1204078370", "note": "Definido o apoio financeiro aos jardins de infância públicos para compra de material didático em 2026-2027.", "tags": ["educacao"] }
+  ]
+}
