@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-15",
+  "overview": "Dia calmo no Diário da República. Destaques: o calendário dos exames nacionais e provas do ano letivo 2026-2027, a reprogramação dos encargos da modernização da Linha de Cascais e novas regras para o pagamento da produção adicional no SNS.",
+  "highlights": [
+    {
+      "id": "1204759050",
+      "headline": "Já há calendário dos exames nacionais de 2026-2027",
+      "explanation": "O Governo fixou as datas das provas de monitorização da aprendizagem, das provas finais do ensino básico, dos exames nacionais do secundário e das provas de equivalência à frequência para o próximo ano letivo. Interessa a alunos, famílias e escolas que preparam o calendário.",
+      "tags": ["educacao"],
+      "importance": "high"
+    },
+    {
+      "id": "1204758398",
+      "headline": "Modernização da Linha de Cascais com encargos reprogramados",
+      "explanation": "A Infraestruturas de Portugal fica autorizada a redistribuir pelos vários anos a despesa com empreitadas, bens e serviços da modernização da Linha de Cascais. Ajusta o calendário financeiro de uma obra que afeta milhares de passageiros diários na área de Lisboa.",
+      "tags": ["infraestruturas", "impostos"],
+      "importance": "medium"
+    },
+    {
+      "id": "1204759030",
+      "headline": "Mudam as regras de pagamento da produção adicional no SNS",
+      "explanation": "É alterada a portaria de junho que define como se paga a atividade feita além do horário normal nos hospitais e centros de saúde, e a que é contratada fora do SNS. Mexe com a forma como o SNS tenta reduzir listas de espera e com a remuneração dos profissionais envolvidos.",
+      "tags": ["saude", "trabalho"],
+      "importance": "medium"
+    },
+    {
+      "id": "1204758399",
+      "headline": "Criado grupo de trabalho para um modelo nacional de recuperação pós-calamidade",
+      "explanation": "Os ministérios da Economia e da Reforma do Estado criam um grupo de trabalho para desenhar um modelo nacional de resposta e recuperação depois de catástrofes.",
+      "tags": ["estado"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1204759031", "note": "Fixados os requisitos técnicos para o fabrico de medicamentos experimentais usados em ensaios clínicos.", "tags": ["saude", "empresas"] },
+    { "id": "1204758764", "note": "Loulé: aprovados os tarifários de água, saneamento e resíduos da Inframoura (Vilamoura) para 2027.", "tags": ["energia", "impostos"] },
+    { "id": "1204759032", "note": "Alterados os perímetros de proteção das captações de água subterrânea para abastecimento público em Alenquer.", "tags": ["energia"] },
+    { "id": "1204758422", "note": "Renovada a autorização para a videovigilância na cidade de Albufeira.", "tags": ["justica", "estado"] }
+  ]
+}
