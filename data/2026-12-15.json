@@ -3080,7 +3080,29 @@
       "summary": "Educação, Ciência e Inovação - Gabinete do Secretário de Estado Adjunto e da Educação Aprova o calendário, para o ano letivo de 2026-2027, das provas de Monitorização da Aprendizagem, das provas finais do ensino básico, das provas de equivalência à frequência do ensino básico, dos exames finais nacionais do ensino secundário e das provas de equivalência à frequência do ensino secundário.",
       "link": "https://diariodarepublica.pt/dr/detalhe/despacho/15113-a-2026-1204759050",
       "candidate": true
+    },
+    {
+      "id": "1204392267",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "29260/2026",
+      "issue": "241/2026",
+      "date": "2026-12-15",
+      "summary": "Unidade Local de Saúde de São José, EPE AQUISIÇÃO STENT DE MALHA METÁLICA EXPANSÍVEL POR BALÃO E BAINHA INTRODUTORA 6FR 55CM RETA OU CURVA",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/29260-2026-1204392267",
+      "candidate": false
+    },
+    {
+      "id": "1205134990",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "29261/2026",
+      "issue": "241/2026",
+      "date": "2026-12-15",
+      "summary": "Unidade Local de Saúde de Santa Maria, EPE 261A000124 - Bicarbonato de sodio 500 mg caps (manipulado)",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/29261-2026-1205134990",
+      "candidate": false
     }
   ],
-  "fetched_at": "2026-12-15T10:10:44+00:00"
+  "fetched_at": "2026-12-15T14:09:46+00:00"
 }

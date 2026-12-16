@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-16",
+  "overview": "Dia calmo no Diário da República. O Governo cria o grupo de trabalho que vai preparar o programa nacional de captura e armazenamento de carbono, a Saúde define como se aplica a tolerância de ponto de 24 e 31 de dezembro no SNS, e são escolhidas as candidaturas ao programa de equipamentos urbanos coletivos.",
+  "highlights": [
+    {
+      "id": "1205164735",
+      "headline": "Arranca a preparação do programa nacional de captura e armazenamento de carbono",
+      "explanation": "Os ministérios da Economia, Ambiente e Agricultura criam um grupo de trabalho para elaborar o Programa Nacional de Captura, Transporte e Armazenamento de Carbono. É o primeiro passo formal para enquadrar esta tecnologia, relevante sobretudo para a indústria pesada e para as metas climáticas.",
+      "tags": ["energia", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1205164757",
+      "headline": "Tolerância de ponto de 24 e 31 de dezembro também no SNS, com regras próprias",
+      "explanation": "A ministra da Saúde fixa as orientações para aplicar a tolerância de ponto de 24 e 31 de dezembro aos serviços e empresas públicas sob a sua tutela, incluindo hospitais. Interessa aos profissionais de saúde e a quem precise de serviços nesses dias.",
+      "tags": ["saude", "trabalho"],
+      "importance": "medium"
+    },
+    {
+      "id": "1205164733",
+      "headline": "Escolhidas as candidaturas ao programa de equipamentos urbanos coletivos",
+      "explanation": "O Secretário de Estado da Administração Local seleciona as candidaturas ao Programa de Equipamentos Urbanos de Utilização Coletiva, que financia equipamentos públicos nos municípios. O resumo não indica valores nem os projetos escolhidos.",
+      "tags": ["estado", "infraestruturas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1205164727", "note": "Expropriações urgentes para repor a EN 8-2 (IC 11) entre os km 15,8 e 16,5, danificada pelas intempéries de 2026.", "tags": ["infraestruturas"] },
+    { "id": "1205178971", "note": "Aprovada a 2.ª revisão do Plano Diretor Municipal de Santa Maria da Feira.", "tags": ["habitacao"] },
+    { "id": "1205178947", "note": "Loulé publica as tarifas de água, saneamento e resíduos da Infralobo (Vale do Lobo) para 2027.", "tags": ["impostos", "energia"] },
+    { "id": "1205178927", "note": "Castro Marim põe em consulta pública a revisão do seu regulamento de benefícios fiscais.", "tags": ["impostos"] },
+    { "id": "1205179196", "note": "Vendas Novas aprova novo regulamento de taxas administrativas municipais.", "tags": ["impostos"] },
+    { "id": "1205178887", "note": "Supervisor dos seguros altera a apólice uniforme do seguro de colheitas de fruta e hortícolas nos Açores.", "tags": ["banca", "empresas"] },
+    { "id": "1205164750", "note": "Fixado o prazo para registar cursos técnicos superiores profissionais (CTeSP) que abram em 2027-2028.", "tags": ["educacao"] },
+    { "id": "1205164747", "note": "Criado grupo de trabalho para um manual de boas práticas nos pedidos de autorização de videovigilância.", "tags": ["justica", "estado"] }
+  ]
+}
