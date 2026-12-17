@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-17",
+  "overview": "Dia sem grandes mudanças fiscais nacionais, mas com duas decisões do Tribunal Constitucional que dão aos reclusos o direito de recorrer quando lhes é negada uma saída ou a preparação para a liberdade condicional. O Governo lança a 10.ª geração do Programa Escolhas e cria um Programa Nacional para as Doenças Raras, e o Funchal aprova o regulamento da sua taxa turística.",
+  "highlights": [
+    {
+      "id": "1205281674",
+      "headline": "Reclusos passam a poder recorrer da recusa de saídas jurisdicionais",
+      "explanation": "O Tribunal Constitucional declarou inconstitucional, com força obrigatória geral, a regra que impedia o recurso quando o juiz recusa uma licença de saída a um recluso. Numa segunda decisão, aplicou o mesmo entendimento à recusa do período de adaptação à liberdade condicional.",
+      "tags": ["justica"],
+      "importance": "medium"
+    },
+    {
+      "id": "1205281663",
+      "headline": "Programa Escolhas arranca a 10.ª geração",
+      "explanation": "O Conselho de Ministros aprovou uma nova geração do Programa Escolhas, o programa público de projetos de inclusão social para crianças e jovens de contextos vulneráveis.",
+      "tags": ["social", "educacao"],
+      "importance": "medium"
+    },
+    {
+      "id": "1205278257",
+      "headline": "Criado o Programa Nacional para as Doenças Raras",
+      "explanation": "Um despacho da Secretária de Estado da Saúde cria um programa nacional dedicado às doenças raras, alterando as regras dos programas de saúde prioritários.",
+      "tags": ["saude"],
+      "importance": "medium"
+    },
+    {
+      "id": "1205281359",
+      "headline": "Funchal aprova regulamento da taxa turística",
+      "explanation": "O município do Funchal publica o regulamento da sua taxa municipal turística, que define as regras de cobrança aos hóspedes do alojamento na cidade.",
+      "tags": ["impostos", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1205281662",
+      "headline": "Mudam as regras dos sapadores florestais",
+      "explanation": "O Governo altera o regime jurídico das equipas e brigadas de sapadores florestais no continente, incluindo os apoios públicos de que podem beneficiar.",
+      "tags": ["energia", "estado"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1205946375", "note": "Segunda decisão do Constitucional: também é recorrível a recusa do período de adaptação à liberdade condicional.", "tags": ["justica"] },
+    { "id": "1205281665", "note": "Alterado o apoio financeiro do Estado à construção e equipamento do futuro Hospital Central da Madeira.", "tags": ["saude", "infraestruturas"] },
+    { "id": "1205525046", "note": "Terceira alteração ao plano de despesas do Fundo Ambiental para 2026.", "tags": ["energia", "impostos"] },
+    { "id": "1205281576", "note": "Odivelas aprova a sua tabela de taxas e outras receitas municipais.", "tags": ["impostos", "estado"] },
+    { "id": "1205281366", "note": "Leiria põe em consulta pública alterações ao regulamento e tabela de taxas municipais.", "tags": ["impostos", "estado"] },
+    { "id": "1205281358", "note": "Funchal adere à tarifa social da água para famílias com menos rendimentos.", "tags": ["social", "energia"] },
+    { "id": "1205281362", "note": "Guimarães altera o regulamento de apoio municipal ao arrendamento.", "tags": ["habitacao", "social"] },
+    { "id": "1205278261", "note": "Arranca a elaboração do programa especial que vai ordenar o uso das albufeiras do Alto Tâmega, Daivões e Gouvães.", "tags": ["energia"] }
+  ]
+}
