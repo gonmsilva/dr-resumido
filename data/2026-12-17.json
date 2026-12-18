@@ -3619,7 +3619,51 @@
       "summary": "Ambiente e Energia - Gabinete da Ministra do Ambiente e Energia Terceira alteração ao despacho anual do Fundo Ambiental para o ano de 2026.",
       "link": "https://diariodarepublica.pt/dr/detalhe/despacho/15199-a-2026-1205525046",
       "candidate": true
+    },
+    {
+      "id": "1206153979",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "29480/2026",
+      "issue": "243/2026",
+      "date": "2026-12-17",
+      "summary": "Serviços Intermunicipalizados de Águas e Resíduos dos Municípios de Loures e Odivelas CPU 9/2026 Prestação de Serviços Continuados de Manutenção e Reparação de Chassis da marca IVECO",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/29480-2026-1206153979",
+      "candidate": false
+    },
+    {
+      "id": "1206156975",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "29478/2026",
+      "issue": "243/2026",
+      "date": "2026-12-17",
+      "summary": "Unidade Local de Saúde de São José, EPE 12026626 - Aquisição de Implantes, Próteses e Consumíveis",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/29478-2026-1206156975",
+      "candidate": false
+    },
+    {
+      "id": "1206156976",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "29479/2026",
+      "issue": "243/2026",
+      "date": "2026-12-17",
+      "summary": "Unidade Local de Saúde de São José, EPE AQUISIÇÃO DE STENT MALHA METALICA EXPANSIVEL POR BALAO, MATRIZ, EXPANSOR IMPLANTE MAMARIO E OUTROS",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/29479-2026-1206156976",
+      "candidate": false
+    },
+    {
+      "id": "1206192114",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "29481/2026",
+      "issue": "243/2026",
+      "date": "2026-12-17",
+      "summary": "Unidade Local de Saúde de São José, EPE Fibra Radiofrequencia p/Cirurgia Endovenosa Varizes dos Membros Inferiores 60X7",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/29481-2026-1206192114",
+      "candidate": false
     }
   ],
-  "fetched_at": "2026-12-17T10:09:51+00:00"
+  "fetched_at": "2026-12-17T14:09:52+00:00"
 }

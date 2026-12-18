@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-18",
+  "overview": "Dia marcado por mudanças no direito das heranças, com um processo especial para vender imóveis de heranças indivisas e arbitragem sucessória, e por uma nova lei do Tribunal de Contas. Lisboa redesenha a sua área de reabilitação urbana a partir de janeiro e o Tribunal Constitucional abre caminho à atualização de pensões de acidentes de trabalho.",
+  "highlights": [
+    {
+      "id": "1206154011",
+      "headline": "Heranças indivisas: novo processo para vender imóveis e arbitragem sucessória",
+      "explanation": "Cria um processo especial para vender um imóvel que faz parte de uma herança ainda por partilhar e um regime de arbitragem para resolver litígios de partilhas fora dos tribunais comuns. Altera o Código Civil, o Código de Processo Civil e o regime da procriação medicamente assistida.",
+      "tags": ["habitacao", "justica"],
+      "importance": "high"
+    },
+    {
+      "id": "1206154005",
+      "headline": "Nova lei de organização e processo do Tribunal de Contas",
+      "explanation": "O Parlamento aprova a lei que passa a reger a organização e o funcionamento do Tribunal de Contas, que fiscaliza a despesa pública e os contratos do Estado.",
+      "tags": ["justica", "estado", "impostos"],
+      "importance": "high"
+    },
+    {
+      "id": "1206191846",
+      "headline": "Lisboa aprova nova delimitação da área de reabilitação urbana",
+      "explanation": "A Câmara de Lisboa redefine a área de reabilitação urbana da cidade, com efeitos a 1 de janeiro de 2027. Estar dentro destas áreas costuma dar acesso a benefícios fiscais nas obras de reabilitação de imóveis.",
+      "tags": ["habitacao", "impostos"],
+      "importance": "medium"
+    },
+    {
+      "id": "1206157049",
+      "headline": "Constitucional manda atualizar pensões de acidentes de trabalho quando a incapacidade se agrava",
+      "explanation": "O Tribunal Constitucional julga inconstitucional a regra que impedia atualizar a pensão de sinistrados com incapacidade inferior a 30% quando, na revisão, se reconhece que a incapacidade piorou mas a nova pensão continua obrigatoriamente remível.",
+      "tags": ["social", "trabalho", "justica"],
+      "importance": "medium"
+    },
+    {
+      "id": "1206154012",
+      "headline": "Alterado o Regulamento da Nacionalidade Portuguesa",
+      "explanation": "O Governo muda o regulamento que define os procedimentos para a aquisição e atribuição da nacionalidade portuguesa. O sumário não detalha as alterações.",
+      "tags": ["estado", "justica"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1206154013", "note": "Força Aérea autorizada a assumir despesa plurianual para comprar um sistema de transporte aéreo estratégico.", "tags": ["empresas", "estado"] },
+    { "id": "1206154007", "note": "Parlamento recomenda ao Governo aumentar a pensão dos antigos combatentes e rever o complemento especial.", "tags": ["social"] },
+    { "id": "1206154006", "note": "Parlamento recomenda medidas de estabilidade laboral e segurança nos serviços de handling dos aeroportos.", "tags": ["trabalho", "infraestruturas"] },
+    { "id": "1206154010", "note": "Criada a carreira especial de técnico de salvamento marítimo na Marinha.", "tags": ["trabalho", "estado"] },
+    { "id": "1206191831", "note": "Cascais põe em consulta pública alterações à tabela de taxas e licenças municipais.", "tags": ["impostos", "estado"] },
+    { "id": "1206191832", "note": "Cascais abre consulta pública à revisão do regulamento de acesso à habitação municipal.", "tags": ["habitacao"] },
+    { "id": "1206191791", "note": "Porto de Aveiro aprova o tarifário para 2027.", "tags": ["infraestruturas", "empresas"] },
+    { "id": "1206156996", "note": "IPMA autorizado a contratar a construção do Biobanco de recursos marinhos, em parceria com Oeiras.", "tags": ["educacao", "infraestruturas"] }
+  ]
+}
