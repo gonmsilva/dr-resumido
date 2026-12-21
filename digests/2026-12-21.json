@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-21",
+  "overview": "Dia marcado por dois acórdãos do Supremo Tribunal Administrativo que fixam regras para quem pede a devolução de impostos retidos na fonte. Há ainda novas regras para a caça, normas técnicas para o cadastro predial e uma mexida nos preços municipais do Porto.",
+  "highlights": [
+    {
+      "id": "1206654085",
+      "headline": "Retenções contrárias ao direito da UE: menos prazo para pedir revisão",
+      "explanation": "O Supremo Tribunal Administrativo uniformizou jurisprudência: quando uma retenção na fonte definitiva viola o direito da União Europeia, isso não conta como «erro imputável aos serviços». Na prática, quem quer recuperar esse imposto não pode beneficiar do prazo mais longo de revisão oficiosa associado a esse tipo de erro.",
+      "tags": ["impostos", "justica"],
+      "importance": "high"
+    },
+    {
+      "id": "1206654086",
+      "headline": "Juros por impostos retidos indevidamente contam desde o indeferimento tácito",
+      "explanation": "Quando uma reclamação graciosa sobre retenções na fonte é primeiro tacitamente indeferida e só depois expressamente recusada, os juros indemnizatórios devidos ao contribuinte contam a partir do indeferimento tácito, e não do expresso. O STA fixou esta regra para todos os tribunais.",
+      "tags": ["impostos", "justica"],
+      "importance": "medium"
+    },
+    {
+      "id": "1206654078",
+      "headline": "Governo altera o regime jurídico da caça",
+      "explanation": "Decreto-lei muda as regras de conservação, fomento e exploração dos recursos cinegéticos, com o objetivo declarado de uma gestão mais sustentável. Afeta caçadores, zonas de caça e proprietários rurais; o resumo não detalha as mudanças concretas.",
+      "tags": ["energia", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1206154074",
+      "headline": "Novas normas técnicas para o cadastro predial",
+      "explanation": "A Direção-Geral do Território aprovou as Normas e Especificações Técnicas de Cadastro Predial, que definem como os prédios são medidos e registados no cadastro. Relevante para proprietários, topógrafos e quem regulariza terrenos.",
+      "tags": ["habitacao"],
+      "importance": "medium"
+    },
+    {
+      "id": "1206586823",
+      "headline": "Porto muda o Cartão Porto. e a tabela de preços municipais",
+      "explanation": "A Câmara do Porto alterou o regulamento do Cartão Porto. e o anexo do Código Regulamentar com a tabela de preços e outras receitas municipais. Interessa a residentes e utilizadores de serviços municipais no Porto.",
+      "tags": ["impostos", "estado"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1206654084", "note": "Nova portaria regula os concursos de ingresso e progressão dos oficiais de justiça.", "tags": ["justica", "trabalho"] },
+    { "id": "1206654079", "note": "Portugal faz uma contribuição voluntária ao Programa Alimentar Mundial (iniciativa Food from Ukraine) para os PALOP.", "tags": ["estado"] },
+    { "id": "1206654080", "note": "Nomeado o conselho de administração da Museus e Monumentos de Portugal para 2027-2029.", "tags": ["estado"] },
+    { "id": "1206654083", "note": "Revista a autorização de despesa da ESPAP para migrar sistemas para a nova Lei de Enquadramento Orçamental.", "tags": ["impostos", "estado"] },
+    { "id": "1206586789", "note": "Évora declara utilidade pública de expropriações para os acessos rodoviários ao novo Hospital Central do Alentejo.", "tags": ["infraestruturas", "saude"] },
+    { "id": "1206154073", "note": "Alterada a delimitação da REN de Santa Maria da Feira no âmbito da revisão do PDM.", "tags": ["energia", "habitacao"] },
+    { "id": "1206586837", "note": "Vila Franca de Xira põe em discussão pública a unidade de execução de Arcena, em Alverca.", "tags": ["habitacao"] },
+    { "id": "1206586476", "note": "Defesa licencia a Blackroute Technologies para comércio e indústria de bens militares; Zollern & Comandita vê licença alargada.", "tags": ["empresas"] }
+  ]
+}
