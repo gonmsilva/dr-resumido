@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-22",
+  "overview": "O Governo fixou o valor médio de construção para 2027, que entra no cálculo do valor patrimonial dos imóveis e, por essa via, do IMI, e aprovou a Estratégia Turismo 2035. O Parlamento recomendou que o suplemento extraordinário passe a fazer parte das pensões, e a Anacom aprovou novas regras sobre a informação que os operadores têm de publicar sobre as suas ofertas.",
+  "highlights": [
+    {
+      "id": "1207010019",
+      "headline": "Fixado o valor médio de construção para 2027",
+      "explanation": "A portaria das Finanças define o valor médio de construção que vigora em 2027. É um dos elementos usados para calcular o valor patrimonial tributário dos imóveis, que serve de base ao IMI. O sumário não indica o montante.",
+      "tags": ["impostos", "habitacao"],
+      "importance": "high"
+    },
+    {
+      "id": "1207010018",
+      "headline": "Governo aprova a Estratégia Turismo 2035",
+      "explanation": "O Conselho de Ministros aprovou a estratégia para o turismo com horizonte em 2035. O sumário não detalha metas nem medidas.",
+      "tags": ["empresas"],
+      "importance": "high"
+    },
+    {
+      "id": "1207010015",
+      "headline": "Parlamento quer suplemento extraordinário integrado nas pensões",
+      "explanation": "A Assembleia da República recomenda ao Governo que aumente as pensões, incorporando nelas o suplemento extraordinário. É uma recomendação: não obriga o Governo nem altera, por si só, o valor das pensões.",
+      "tags": ["social"],
+      "importance": "medium"
+    },
+    {
+      "id": "1207007410",
+      "headline": "Anacom define que informação os operadores têm de publicar sobre as ofertas",
+      "explanation": "O novo regulamento estabelece as informações relevantes que as empresas de internet e de comunicações, como chamadas e mensagens, têm de publicar sobre as suas ofertas. Afeta os operadores e quem compara ou contrata estes serviços.",
+      "tags": ["empresas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1207007691", "note": "Faro suspende parte do PDM e adota medidas preventivas para avançar com o programa de habitação de iniciativa pública.", "tags": ["habitacao"] },
+    { "id": "1207010017", "note": "Suspenso o prazo da comissão de inquérito à atuação de Luís Neves enquanto diretor da Polícia Judiciária.", "tags": ["estado", "justica"] },
+    { "id": "1207010016", "note": "Suspenso o prazo da comissão de inquérito aos negócios dos incêndios rurais.", "tags": ["estado"] },
+    { "id": "1207010020", "note": "A Madeira propõe ao Parlamento alterar a lei que proíbe o bloqueio geográfico e a discriminação nas vendas online a consumidores das regiões autónomas.", "tags": ["empresas", "justica"] },
+    { "id": "1206654158", "note": "A ULS do Alto Ave pode avançar com a despesa plurianual para um centro de procriação medicamente assistida e consulta externa.", "tags": ["saude", "impostos"] },
+    { "id": "1206654159", "note": "Autorizada a despesa para reabilitar fachadas e reparar elevadores do Hospital de Guimarães em 2027 e 2028.", "tags": ["saude", "impostos"] },
+    { "id": "1207007468", "note": "Alcoutim publica o tarifário de água, saneamento e resíduos para 2027.", "tags": ["impostos", "energia"] },
+    { "id": "1207007446", "note": "Aberto o processo para classificar como bem de interesse nacional a pintura Agnus Dei, atribuída a Josefa de Óbidos.", "tags": ["estado"] }
+  ]
+}
