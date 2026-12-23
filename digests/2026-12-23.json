@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-23",
+  "overview": "O Governo fixou a idade normal de acesso à pensão de velhice em 2028, a medida do dia com maior alcance. A Infraestruturas de Portugal foi autorizada a repartir os encargos com a alimentação elétrica da linha de alta velocidade Porto-Lisboa, em Estarreja e Coimbra, e as Finanças publicaram a lista de jurisdições participantes na troca automática de informações financeiras.",
+  "highlights": [
+    {
+      "id": "1207368194",
+      "headline": "Fixada a idade normal da reforma em 2028",
+      "explanation": "A portaria determina a idade normal de acesso à pensão de velhice em 2028. Interessa a quem planeia reformar-se nesse ano. O sumário não indica a idade; é preciso consultar o diploma.",
+      "tags": ["social", "trabalho"],
+      "importance": "high"
+    },
+    {
+      "id": "1207085657",
+      "headline": "Alta velocidade Porto-Lisboa: encargos com a subestação de Estarreja",
+      "explanation": "A Infraestruturas de Portugal fica autorizada a repartir os encargos do protocolo para a alimentação da subestação de tração de Estarreja, na nova linha Porto-Lisboa. Uma portaria idêntica, publicada no mesmo dia, trata da subestação de Coimbra.",
+      "tags": ["infraestruturas", "impostos"],
+      "importance": "medium"
+    },
+    {
+      "id": "1207368193",
+      "headline": "Finanças publicam lista de jurisdições na troca de informações financeiras",
+      "explanation": "A portaria estabelece a lista das jurisdições participantes prevista no Decreto-Lei n.º 64/2016, o diploma sobre a troca automática de informações financeiras. Interessa sobretudo aos bancos e a quem tem contas em mais de um país.",
+      "tags": ["impostos", "banca"],
+      "importance": "medium"
+    },
+    {
+      "id": "1207085669",
+      "headline": "Estado aprova contrato de investimento com a Iber-Oleff e a Iberomoldes",
+      "explanation": "Foi aprovada a minuta do contrato de investimento a celebrar entre a AICEP e a Iber-Oleff, a Nova Iberomoldes e a Iberomoldes, no âmbito dos incentivos à inovação produtiva. O sumário não indica o valor.",
+      "tags": ["empresas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1207085658", "note": "Alta velocidade Porto-Lisboa: autorizada a repartição de encargos com a alimentação da subestação de tração de Coimbra.", "tags": ["infraestruturas", "impostos"] },
+    { "id": "1207085660", "note": "Publicada a taxa de referência para o cálculo das bonificações (TRCB).", "tags": ["banca"] },
+    { "id": "1207368192", "note": "Retificado o decreto-lei de outubro que alterou o Regime Geral da Gestão de Resíduos.", "tags": ["energia"] },
+    { "id": "1207368190", "note": "Designado o presidente do conselho superior do Conselho das Finanças Públicas.", "tags": ["estado", "impostos"] },
+    { "id": "1207085662", "note": "INEM autorizado a assumir em 2027 a compra de veículos equipados para o transporte de doentes críticos.", "tags": ["saude", "impostos"] },
+    { "id": "1207085668", "note": "Autorizada a despesa com a recuperação do Palácio Nacional de Mafra e do Museu Nacional de Machado de Castro.", "tags": ["infraestruturas", "impostos"] },
+    { "id": "1207303088", "note": "Esposende publica o regulamento municipal de benefícios fiscais.", "tags": ["impostos", "estado"] },
+    { "id": "1207303117", "note": "Sines altera o Plano de Pormenor da Zona Poente da cidade.", "tags": ["habitacao"] }
+  ]
+}
