@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-24",
+  "overview": "Na véspera de Natal, o Governo fez avançar a segunda parceria público-privada da linha de alta velocidade Porto-Lisboa. As Finanças publicaram também as regras práticas para a comunicação de dados sobre criptoativos ao fisco, e foram autorizados novos compromissos para os cuidados continuados até 2028.",
+  "highlights": [
+    {
+      "id": "1207375909",
+      "headline": "Alta velocidade Porto-Lisboa: Governo aprova avaliação das propostas da segunda PPP",
+      "explanation": "O Conselho de Ministros aprovou o relatório final de análise das propostas para a segunda parceria público-privada da linha de alta velocidade Porto-Lisboa. Reprogramou também os encargos do Estado com o contrato de concessão ao longo dos anos.",
+      "tags": ["infraestruturas", "impostos", "empresas"],
+      "importance": "high"
+    },
+    {
+      "id": "1207375913",
+      "headline": "Criptoativos: aprovados os modelos de registo e de declaração ao fisco",
+      "explanation": "As Finanças aprovaram os modelos oficiais para o registo de operadores de criptoativos e para as declarações que lhes são exigidas. Outra portaria do mesmo dia define o ficheiro a usar nas comunicações de dados previstas no mesmo regime e no Código do IRS.",
+      "tags": ["impostos", "banca", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1207371368",
+      "headline": "Cuidados continuados: autorizados novos contratos para 2026-2028",
+      "explanation": "A Segurança Social e a Administração Central do Sistema de Saúde podem assumir despesa de vários anos com unidades e equipas da Rede Nacional de Cuidados Continuados Integrados. A autorização cobre novos contratos-programa e o alargamento dos que já estão em execução.",
+      "tags": ["saude", "social"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    {
+      "id": "1207375911",
+      "note": "Define o ficheiro a usar nas comunicações ao fisco previstas no regime dos criptoativos e no artigo 124.º-A do Código do IRS.",
+      "tags": ["impostos", "empresas"]
+    },
+    {
+      "id": "1207375912",
+      "note": "Fixa a lista das «outras jurisdições sujeitas a comunicação» prevista na Lei n.º 26/2026.",
+      "tags": ["impostos"]
+    },
+    {
+      "id": "1207375910",
+      "note": "Regula o ficheiro a usar para cumprir outra das obrigações de comunicação previstas no Decreto-Lei n.º 61/2013.",
+      "tags": ["impostos"]
+    },
+    {
+      "id": "1207371365",
+      "note": "Prolonga a duração do Grupo de Trabalho para a Reforma do Estado.",
+      "tags": ["estado"]
+    },
+    {
+      "id": "1207374172",
+      "note": "Vila Franca de Xira aprova a delimitação da unidade de execução Quinta das Cortes/Quinta do Cochão.",
+      "tags": ["habitacao"]
+    },
+    {
+      "id": "1207371369",
+      "note": "Marca para 28 de fevereiro de 2027 as eleições intercalares para a Assembleia de Freguesia de Midões, em Tábua.",
+      "tags": ["estado"]
+    }
+  ]
+}
