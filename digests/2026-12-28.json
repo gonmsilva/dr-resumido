@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-28",
+  "overview": "O Governo alterou a autorização de despesa que financia até 12 000 casas públicas a custos acessíveis. Foi também prolongado o mandato da equipa responsável pelo cadastro simplificado de terrenos, e Porto Moniz publicou o regulamento da sua taxa turística. De resto, um dia calmo, dominado por perímetros de proteção de captações de água.",
+  "highlights": [
+    {
+      "id": "1207374458",
+      "headline": "Governo altera o financiamento de até 12 000 casas a custos acessíveis",
+      "explanation": "Muda a resolução de outubro de 2025 que autoriza o IHRU a gastar, ao longo de vários anos, na compra, construção e reabilitação de até 12 000 habitações. As casas destinam-se ao parque público de habitação a custos acessíveis. O sumário não diz o que muda em concreto.",
+      "tags": ["habitacao", "impostos"],
+      "importance": "high"
+    },
+    {
+      "id": "1207374459",
+      "headline": "Equipa do cadastro simplificado de terrenos continua em funções",
+      "explanation": "O Governo prorrogou o mandato da estrutura de missão encarregada de expandir o Sistema de Informação Cadastral Simplificada, que serve para identificar os terrenos e os seus proprietários. O sumário não indica o novo prazo.",
+      "tags": ["habitacao", "estado"],
+      "importance": "medium"
+    },
+    {
+      "id": "1207368269",
+      "headline": "Porto Moniz publica regulamento da taxa turística",
+      "explanation": "O município madeirense de Porto Moniz publicou o regulamento da taxa turística do concelho. O sumário não indica o valor nem as isenções.",
+      "tags": ["impostos", "empresas"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    {
+      "id": "1207374462",
+      "note": "Regras para o Ministério das Finanças transferir para a ADSE as verbas relativas aos aposentados isentos de contribuição.",
+      "tags": ["saude", "impostos"]
+    },
+    {
+      "id": "1207374460",
+      "note": "Alterada a reprogramação dos encargos com a produção e o envio do Documento Único Automóvel.",
+      "tags": ["impostos", "estado"]
+    },
+    {
+      "id": "1207374470",
+      "note": "Definidas as regras de apoio às atividades de cooperação dos grupos de ação local, no âmbito da Política Agrícola Comum.",
+      "tags": ["empresas"]
+    },
+    {
+      "id": "1207374463",
+      "note": "Aprovados os perímetros de proteção das captações de água subterrânea da Caridade, em Ourém; outras portarias do dia fazem o mesmo para mais captações em Ourém e Montemor-o-Novo.",
+      "tags": ["energia"]
+    },
+    {
+      "id": "1207368216",
+      "note": "Aprovado um novo modelo de alcoolímetro qualitativo pela Autoridade Nacional de Segurança Rodoviária.",
+      "tags": ["estado"]
+    },
+    {
+      "id": "1207368268",
+      "note": "Portimão inicia um novo procedimento para elaborar o Plano de Pormenor de Equipamentos do Barranco do Rodrigo.",
+      "tags": ["habitacao"]
+    },
+    {
+      "id": "1207368274",
+      "note": "Novo regulamento de taxas e preços na União das Freguesias de Freixianda, Ribeira do Fárrio e Formigais.",
+      "tags": ["impostos", "estado"]
+    }
+  ]
+}
