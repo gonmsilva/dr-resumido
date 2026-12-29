@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-29",
+  "overview": "O Tribunal de Contas publicou o seu parecer sobre as contas do Estado de 2025. O Governo autorizou várias despesas plurianuais, entre elas os helicópteros ligeiros de combate a incêndios até 2031 e as obras na Base Aérea de Beja para instalar a linha de montagem do avião A-29N. A ADSE tem os membros do conselho diretivo designados e o prazo de candidaturas ao PARES 3.0 foi alargado até 29 de janeiro.",
+  "highlights": [
+    {
+      "id": "1208006027",
+      "headline": "Tribunal de Contas publica parecer sobre as contas do Estado de 2025",
+      "explanation": "É o relatório anual em que o Tribunal de Contas analisa a Conta Geral do Estado, ou seja, a forma como o dinheiro público foi cobrado e gasto em 2025. O sumário não adianta as conclusões.",
+      "tags": ["impostos", "estado"],
+      "importance": "high"
+    },
+    {
+      "id": "1208027296",
+      "headline": "Helicópteros ligeiros de combate a incêndios com despesa autorizada até 2031",
+      "explanation": "A Força Aérea pode contratar serviços para os helicópteros Ecureuil AS350B3 entre 2027 e 2031. Estes aparelhos fazem parte do dispositivo aéreo complementar de combate a incêndios rurais.",
+      "tags": ["estado", "energia"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208027307",
+      "headline": "Base Aérea de Beja vai ter obras para receber a linha de montagem do A-29N",
+      "explanation": "O Governo autorizou a Força Aérea a gastar, ao longo de vários anos, na adaptação e remodelação de instalações já existentes na Base Aérea n.º 11. O objetivo é instalar ali a linha de montagem do avião A-29N.",
+      "tags": ["empresas", "infraestruturas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1207766254",
+      "headline": "Candidaturas ao PARES 3.0 prolongadas até 29 de janeiro",
+      "explanation": "As entidades que querem concorrer a este programa de apoio ao alargamento da rede de equipamentos sociais têm mais tempo para apresentar candidatura: o prazo passa para 29 de janeiro de 2027.",
+      "tags": ["social"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208027308",
+      "headline": "Governo designa os membros do conselho diretivo da ADSE",
+      "explanation": "O Conselho de Ministros designou os membros da direção do instituto que gere a ADSE, o sistema de saúde dos trabalhadores e aposentados do Estado. O sumário não indica os nomes.",
+      "tags": ["saude", "estado"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208006055",
+      "headline": "Faro aprova novo regulamento geral de taxas municipais",
+      "explanation": "O município aprovou o regulamento que enquadra as taxas cobradas pela câmara. Interessa a residentes e empresas do concelho; o sumário não diz que valores mudam.",
+      "tags": ["impostos", "estado"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1208027305", "note": "Autorizada a despesa plurianual com a participação de Portugal na Agência Espacial Europeia.", "tags": ["educacao", "empresas"] },
+    { "id": "1208027300", "note": "A estratégia nacional de adaptação às alterações climáticas, que vem de 2020, continua em vigor até 1 de dezembro de 2027.", "tags": ["energia"] },
+    { "id": "1208027295", "note": "Aprovado o plano nacional para controlar a macroalga invasora Rugulopteryx okamurae até 2030.", "tags": ["energia"] },
+    { "id": "1208027304", "note": "PDM do Crato parcialmente suspenso por um ano, no âmbito do projeto da Barragem do Pisão.", "tags": ["habitacao", "infraestruturas"] },
+    { "id": "1208027298", "note": "Reprogramada a despesa do acordo de cooperação para cuidados de saúde no Hospital da Prelada.", "tags": ["saude"] },
+    { "id": "1208027302", "note": "Alterada a autorização de despesa para financiar as unidades de investigação e desenvolvimento entre 2025 e 2030.", "tags": ["educacao"] },
+    { "id": "1208006073", "note": "Ribeira Grande atualiza a tabela de taxas municipais.", "tags": ["impostos", "estado"] },
+    { "id": "1208006056", "note": "Figueira da Foz abre o procedimento para a 14.ª alteração à primeira revisão do seu PDM.", "tags": ["habitacao"] }
+  ]
+}
