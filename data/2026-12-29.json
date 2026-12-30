@@ -1408,7 +1408,40 @@
       "summary": "AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM Leasing financeiro para aquisição de posto de carregamento rápido DC 240 kW para camiões",
       "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/30094-2026-1208027324",
       "candidate": false
+    },
+    {
+      "id": "1208027329",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "30096/2026",
+      "issue": "250/2026",
+      "date": "2026-12-29",
+      "summary": "Município de Bragança Aquisição de Serviços para Operação e Manutenção de Sistemas Públicos de Abastecimento de Água e Tratamento de Águas Residuais.",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/30096-2026-1208027329",
+      "candidate": false
+    },
+    {
+      "id": "1208076601",
+      "series": "II",
+      "type": "Anúncio de procedimento",
+      "number": "30095/2026",
+      "issue": "250/2026",
+      "date": "2026-12-29",
+      "summary": "A. D. A. M. - Águas do Alto Minho, SA REMODELAÇÃO DE REDES DE ÁGUAS RESIDUAIS COM ELEVADA CRITICIDADE",
+      "link": "https://diariodarepublica.pt/dr/detalhe/anuncio-procedimento/30095-2026-1208076601",
+      "candidate": false
+    },
+    {
+      "id": "1208027327",
+      "series": "II",
+      "type": "Despacho n.º 15485-B/2026 - Diário da República n.º 250/2026, Suplemento, Série II de 2026-12-29",
+      "number": "",
+      "issue": "",
+      "date": "2026-12-29",
+      "summary": "Finanças - Gabinete do Ministro de Estado e das Finanças Autoriza o reforço da concessão da garantia pelo Fundo de Contragarantia Mútuo, no âmbito das Linhas InvestEU.",
+      "link": "https://diariodarepublica.pt/dr/detalhe/despacho/15485-b-2026-1208027327",
+      "candidate": true
     }
   ],
-  "fetched_at": "2026-12-29T10:10:07+00:00"
+  "fetched_at": "2026-12-29T14:10:07+00:00"
 }

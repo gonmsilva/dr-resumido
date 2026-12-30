@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-30",
+  "overview": "O Governo aprovou o plano de ação contra a pobreza até 2030 e o Plano Nacional de Integração. Na energia, o apoio «Botija de Gás Solidária» continua em 2027 e ficou definido quem financia a tarifa social. Lisboa alterou as regras dos benefícios fiscais nos impostos municipais e a Madeira tem Orçamento para 2027.",
+  "highlights": [
+    {
+      "id": "1208242072",
+      "headline": "Governo aprova plano de ação contra a pobreza até 2030",
+      "explanation": "O Conselho de Ministros aprovou o Plano de Ação 2026-2030, que concretiza a Estratégia Nacional de Combate à Pobreza 2021-2030. O sumário não detalha as medidas.",
+      "tags": ["social"],
+      "importance": "high"
+    },
+    {
+      "id": "1208242070",
+      "headline": "Aprovado o Plano Nacional de Integração",
+      "explanation": "O Conselho de Ministros aprovou o Plano Nacional de Integração. O sumário publicado não indica as medidas nem os prazos.",
+      "tags": ["social", "estado"],
+      "importance": "high"
+    },
+    {
+      "id": "1208256932",
+      "headline": "«Botija de Gás Solidária» prolongada para 2027",
+      "explanation": "O regime excecional do apoio extraordinário à compra de botijas de gás é estendido a 2027.",
+      "tags": ["energia", "social"],
+      "importance": "high"
+    },
+    {
+      "id": "1208241734",
+      "headline": "ERSE reparte os custos da tarifa social de 2027",
+      "explanation": "O regulador da energia definiu como se divide o financiamento da tarifa social em 2027. A diretiva inclui também ajustamentos relativos a anos anteriores.",
+      "tags": ["energia", "social", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208242001",
+      "headline": "Lisboa altera benefícios fiscais nos impostos municipais",
+      "explanation": "O Município de Lisboa alterou o regulamento que define os benefícios fiscais nos impostos municipais. O sumário não especifica o que muda.",
+      "tags": ["impostos", "estado"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208256879",
+      "headline": "Madeira aprova Orçamento para 2027",
+      "explanation": "A Assembleia Legislativa da Madeira aprovou o Orçamento da região para 2027. O plano de investimentos para o mesmo ano foi publicado em separado, no mesmo dia.",
+      "tags": ["impostos", "estado"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1208242002", "note": "Loulé publica um projeto de regulamento para a gestão sustentável do alojamento local.", "tags": ["habitacao", "empresas"] },
+    { "id": "1208241985", "note": "Cascais altera o seu regulamento de benefícios fiscais.", "tags": ["impostos", "estado"] },
+    { "id": "1208256940", "note": "Oeiras altera as regras dos benefícios fiscais aplicáveis a impostos.", "tags": ["impostos", "estado"] },
+    { "id": "1208242009", "note": "Mafra atualiza a tabela de taxas e tarifas municipais para 2027.", "tags": ["impostos", "estado"] },
+    { "id": "1208242074", "note": "Há novas instruções para preencher a declaração modelo 39 do IRS.", "tags": ["impostos"] },
+    { "id": "1208256877", "note": "Definido um regime especial de disponibilização pública de medicamentos para doentes com paramiloidose.", "tags": ["saude"] },
+    { "id": "1208256876", "note": "Novas regras para classificar e gerir resíduos hospitalares e outros com risco biológico.", "tags": ["saude", "energia"] },
+    { "id": "1208241702", "note": "A Bolsa de Peritos para as Energias Renováveis é prolongada até ao final de 2027.", "tags": ["energia"] }
+  ]
+}
