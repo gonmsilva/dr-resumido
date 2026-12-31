@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-31",
+  "overview": "O último dia do ano traz as tarifas da eletricidade para 2027 e oito portarias que definem regimes especiais de disponibilização pública de medicamentos, da doença de Alzheimer à infertilidade, e da vacina pneumocócica para maiores de 65 anos. O Governo alarga ainda apoios extraordinários ao transporte não urgente de doentes e aos grossistas de medicamentos, e define as prioridades e o orçamento da Agência para a Investigação e Inovação até 2031.",
+  "highlights": [
+    {
+      "id": "1208722178",
+      "headline": "ERSE publica as tarifas da eletricidade para 2027",
+      "explanation": "A Entidade Reguladora dos Serviços Energéticos fixa as tarifas e os preços da energia elétrica e de outros serviços para 2027. O sumário não indica a variação face a 2026.",
+      "tags": ["energia"],
+      "importance": "high"
+    },
+    {
+      "id": "1208661804",
+      "headline": "Novas regras de disponibilização pública de medicamentos para várias doenças",
+      "explanation": "Esta portaria define o regime especial para os medicamentos da doença de Alzheimer e é uma de oito publicadas hoje. As outras abrangem dor moderada a forte, infertilidade, doença inflamatória intestinal, artrite reumatoide e doenças afins, insuficiência renal crónica e transplante renal, lúpus, hemofilia e hemoglobinopatias, e a vacina pneumocócica para pessoas com 65 ou mais anos. Os sumários não detalham as condições de acesso.",
+      "tags": ["saude"],
+      "importance": "high"
+    },
+    {
+      "id": "1208661796",
+      "headline": "Apoios extraordinários alargados ao transporte de doentes e aos grossistas de medicamentos",
+      "explanation": "As empresas de transporte não urgente de doentes e as de distribuição por grosso de medicamentos passam a estar abrangidas pelos apoios financeiros extraordinários e temporários criados em outubro.",
+      "tags": ["empresas", "saude"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208661797",
+      "headline": "Governo define prioridades e orçamento da ciência e inovação para 2027-2031",
+      "explanation": "A resolução fixa os domínios estratégicos da Agência para a Investigação e Inovação e a forma como o seu orçamento é repartido entre as áreas de investigação e a promoção da inovação nos próximos cinco anos.",
+      "tags": ["educacao", "empresas"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208718045",
+      "headline": "Grupo de trabalho vai propor medidas para acabar com alunos sem aulas",
+      "explanation": "O Ministério da Educação cria um grupo para propor e acompanhar medidas que eliminem os casos de alunos sem aulas e ajudem esses alunos a recuperar as aprendizagens.",
+      "tags": ["educacao"],
+      "importance": "medium"
+    },
+    {
+      "id": "1208722260",
+      "headline": "Vila Franca de Xira atualiza taxas de urbanismo para 2027",
+      "explanation": "As taxas e os preços municipais das operações de urbanização e edificação são atualizados de acordo com o índice de preços no consumidor. Afeta quem constrói ou licencia obras no concelho. Um segundo regulamento atualiza da mesma forma as restantes taxas municipais.",
+      "tags": ["habitacao", "impostos"],
+      "importance": "medium"
+    }
+  ],
+  "other": [
+    { "id": "1208718074", "note": "O Banco de Portugal altera as regras prudenciais aplicáveis aos bancos, na sequência de uma orientação do Banco Central Europeu.", "tags": ["banca"] },
+    { "id": "1208661799", "note": "Fixada a taxa unitária de terminal para 2027, usada no cálculo do que se paga pela navegação aérea nos aeroportos públicos nacionais.", "tags": ["infraestruturas", "impostos"] },
+    { "id": "1208718055", "note": "Aprovada a Estratégia Nacional de Prevenção e Controlo da Doença dos Legionários 2040.", "tags": ["saude"] },
+    { "id": "1208718026", "note": "Aprovada a minuta do contrato de investimento com a Vizelpas Flexible Films, no âmbito dos incentivos à inovação produtiva.", "tags": ["empresas"] },
+    { "id": "1208661811", "note": "Os Açores criam um apoio financeiro de emergência para os produtores de milho da região.", "tags": ["empresas"] },
+    { "id": "1208722207", "note": "Barrancos aprova a revisão do Plano Diretor Municipal.", "tags": ["habitacao"] },
+    { "id": "1208728598", "note": "Portaria das Finanças sobre a percentagem a afetar ao Fundo de Estabilização Tributário.", "tags": ["impostos", "estado"] },
+    { "id": "1208718024", "note": "Autorizada a despesa plurianual para a empreitada de recuperação do Mosteiro da Batalha.", "tags": ["infraestruturas", "impostos"] }
+  ]
+}
